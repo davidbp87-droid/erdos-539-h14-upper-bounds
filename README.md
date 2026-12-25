@@ -1,5 +1,9 @@
 # Erdős Problem #539 — upper bounds h(14) ≤ 11, h(16) ≤ 12, h(18) ≤ 13, h(20) ≤ 14
 
+## Correction / follow-up (2026-12-25)
+
+Correction / follow-up (2026-12-25, review): a later claim determines h(14) = 11 exactly. The witness below giving h(14) <= 11 is consistent with, and matches, that exact value; the matching lower bound h(14) >= 11 is from the later claim, not from this package, which by itself only proved 10 <= h(14) <= 11.
+
 Erdős Problem #539 asks to estimate
 h(n) = min |Q(A)| over n-element sets A of positive integers, where
 Q(A) = {a/gcd(a,b) : a, b ∈ A}. The growth order of h(n) is open
